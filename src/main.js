@@ -25,11 +25,3 @@ import './js/work-example'
 import './js/carousel'
 import './js/print'
 import './js/battery-saver'
-
-// slideshow block (vendor) - JS + SCSS, only if the package is installed
-const slideshow = import.meta.webpackContext('PROJECT_ROOT_DIR/vendor', {
-  recursive: true,
-  regExp: /^\.\/sunnysideup\/slideshowblock\/client\/src\/(main\.js|scss\/main\.scss)$/,
-  exclude: /\/vendor\/(?!sunnysideup(\/slideshowblock(\/client(\/src(\/.*)?)?)?)?$)/,
-});
-slideshow.keys().forEach(slideshow);
