@@ -6,6 +6,9 @@
 // Prefer var(--...) in new code.
 // ---------------------------------------------------------------------
 :root {
+  // --- forms ---
+  --form-border-radius: 0.8rem;
+
   // --- colours (duplicates alias their canonical value) ---
   --colour-white: #fff;
   --colour-black: #000;
