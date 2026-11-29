@@ -17,7 +17,6 @@
         display: block;
         margin: 0;
         padding: 4rem 0;
-        max-width: var(--quote-max-width);
         overflow: hidden;
         text-align: left;
         text-wrap: balance;
@@ -106,7 +105,7 @@ main#main blockquote.main-quote p {
 // short landscape screens: height is the limiting factor
 @media (max-height: 400px) {
     .main-quote {
-        padding-top: 60vh;
+        padding-top: 20vh;
         p {
             font-size: calc(3vw + 3vh);
         }

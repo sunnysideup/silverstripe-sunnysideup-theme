@@ -9,6 +9,12 @@
         content: none;
     }
 
+    // heading for the table of contents: hidden, only shown when the TOC is on
+    // (see components/toc.scss; the visible title below is an h3 in the info panel)
+    .work-example-toc-title {
+        display: none;
+    }
+
     // title: at the top of the left-hand info panel
     .work-example-details > .content-element__title {
         width: 100%;

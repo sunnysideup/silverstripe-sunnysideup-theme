@@ -107,6 +107,11 @@ footer#footer {
     .card-holder {
         column-gap: 4rem;
     }
+    .main-quote {
+        p {
+            max-width: var(--quote-max-width);
+        }
+    }
 }
 
 // ---------------------------------------------------------------- 900+

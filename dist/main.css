@@ -1932,7 +1932,6 @@ footer#footer .image-holder img {
   display: block;
   margin: 0;
   padding: 4rem 0;
-  max-width: var(--quote-max-width);
   overflow: hidden;
   text-align: left;
   text-wrap: balance;
@@ -2005,7 +2004,7 @@ main#main blockquote.main-quote p {
 }
 @media (max-height: 400px) {
   .main-quote {
-    padding-top: 60vh;
+    padding-top: 20vh;
   }
   .main-quote p {
     font-size: calc(3vw + 3vh);
@@ -2900,6 +2899,9 @@ footer#footer #theme-selectors {
   .card-holder {
     column-gap: 4rem;
   }
+  .main-quote p {
+    max-width: var(--quote-max-width);
+  }
 }
 @media (min-width: 900px) {
   .element .image-container.full {
@@ -3059,6 +3061,9 @@ footer#footer #theme-selectors {
 .element.sunnysideup__app__elements__workexample::before {
   content: none;
 }
+.element.sunnysideup__app__elements__workexample .work-example-toc-title {
+  display: none;
+}
 .element.sunnysideup__app__elements__workexample .work-example-details > .content-element__title {
   width: 100%;
   margin: 0 0 2rem;
@@ -3098,6 +3103,7 @@ footer#footer #theme-selectors {
   background: var(--colour-burned-sunny-side-up);
   padding: 0.25rem 0.5rem !important;
   border-radius: 0.5rem;
+  font-size: 2.1rem !important;
 }
 .element.sunnysideup__app__elements__workexample .work-example-details h4,
 .element.sunnysideup__app__elements__workexample .work-example-details h4 * {
