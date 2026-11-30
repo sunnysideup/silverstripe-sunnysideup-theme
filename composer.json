@@ -8,11 +8,8 @@
   ],
   "license": "BSD-3-Clause",
   "require": {
-    "silverstripe/framework": "^6.0",
+    "silverstripe/framework": "^6.3.10",
     "sunnysideup/webpack_requirements_backend": "dev-main"
-  },
-  "require-dev": {
-    "sunnysideup/sswebpack_engine_only": "6.x-dev"
   },
   "extra": {
     "installer-name": "sun",
