@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0a14ff5e192d49e34a96dcec5fb7c772",
+    "content-hash": "6fa89e57d314bf0c43e6ef6171499141",
     "packages": [
         {
             "name": "composer/ca-bundle",
@@ -2345,6 +2345,73 @@
             "time": "2024-11-25T09:31:54+00:00"
         },
         {
+            "name": "silverstripe/admin",
+            "version": "3.3.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/silverstripe/silverstripe-admin.git",
+                "reference": "983699b55aeaece71beffaa9ad38a0bd220efd9c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-admin/zipball/983699b55aeaece71beffaa9ad38a0bd220efd9c",
+                "reference": "983699b55aeaece71beffaa9ad38a0bd220efd9c",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3",
+                "silverstripe/framework": "^6.2",
+                "silverstripe/versioned": "^3"
+            },
+            "require-dev": {
+                "phpstan/extension-installer": "^1.3",
+                "phpunit/phpunit": "^11.3",
+                "silverstripe/frameworktest": "^2",
+                "silverstripe/standards": "^1",
+                "squizlabs/php_codesniffer": "^3.7"
+            },
+            "type": "silverstripe-vendormodule",
+            "extra": {
+                "expose": [
+                    "client/dist",
+                    "client/lang",
+                    "thirdparty"
+                ]
+            },
+            "autoload": {
+                "psr-4": {
+                    "SilverStripe\\Admin\\": "code/",
+                    "SilverStripe\\Admin\\Tests\\": "tests/php/",
+                    "SilverStripe\\Admin\\Tests\\Behat\\Context\\": "tests/behat/src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "SilverStripe",
+                    "homepage": "http://silverstripe.com"
+                },
+                {
+                    "name": "The SilverStripe Community",
+                    "homepage": "http://silverstripe.org"
+                }
+            ],
+            "description": "SilverStripe admin interface",
+            "homepage": "http://silverstripe.org",
+            "keywords": [
+                "admin",
+                "silverstripe"
+            ],
+            "support": {
+                "issues": "https://github.com/silverstripe/silverstripe-admin/issues",
+                "source": "https://github.com/silverstripe/silverstripe-admin/tree/3.3.1"
+            },
+            "time": "2026-12-04T07:31:10+00:00"
+        },
+        {
             "name": "silverstripe/assets",
             "version": "3.3.4",
             "source": {
@@ -2414,6 +2481,78 @@
                 "source": "https://github.com/silverstripe/silverstripe-assets/tree/3.3.4"
             },
             "time": "2026-11-19T10:37:26+00:00"
+        },
+        {
+            "name": "silverstripe/cms",
+            "version": "6.3.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/silverstripe/silverstripe-cms.git",
+                "reference": "b2541ab9264b1dc1dee38f0cca457489060a0aca"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-cms/zipball/b2541ab9264b1dc1dee38f0cca457489060a0aca",
+                "reference": "b2541ab9264b1dc1dee38f0cca457489060a0aca",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3",
+                "silverstripe/admin": "^3.2",
+                "silverstripe/framework": "^6.2",
+                "silverstripe/reports": "^6",
+                "silverstripe/siteconfig": "^6",
+                "silverstripe/versioned": "^3",
+                "silverstripe/versioned-admin": "^3"
+            },
+            "require-dev": {
+                "phpstan/extension-installer": "^1.3",
+                "phpunit/phpunit": "^11.3",
+                "silverstripe/standards": "^1",
+                "squizlabs/php_codesniffer": "^3.7"
+            },
+            "type": "silverstripe-vendormodule",
+            "extra": {
+                "expose": [
+                    "client/dist",
+                    "client/lang"
+                ]
+            },
+            "autoload": {
+                "psr-4": {
+                    "SilverStripe\\CMS\\": [
+                        "code/",
+                        "_legacy/"
+                    ],
+                    "SilverStripe\\CMS\\Tests\\": "code/php/",
+                    "SilverStripe\\CMS\\Tests\\Behaviour\\": "tests/behat/src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "SilverStripe",
+                    "homepage": "http://silverstripe.com"
+                },
+                {
+                    "name": "The SilverStripe Community",
+                    "homepage": "http://silverstripe.org"
+                }
+            ],
+            "description": "The SilverStripe Content Management System",
+            "homepage": "http://silverstripe.org",
+            "keywords": [
+                "cms",
+                "silverstripe"
+            ],
+            "support": {
+                "issues": "https://github.com/silverstripe/silverstripe-cms/issues",
+                "source": "https://github.com/silverstripe/silverstripe-cms/tree/6.3.3"
+            },
+            "time": "2026-12-04T07:31:12+00:00"
         },
         {
             "name": "silverstripe/config",
@@ -2612,6 +2751,131 @@
             "time": "2026-11-23T21:14:03+00:00"
         },
         {
+            "name": "silverstripe/reports",
+            "version": "6.3.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/silverstripe/silverstripe-reports.git",
+                "reference": "d4ef1a4440502c7036c5ccd91d986f165bc2a66d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-reports/zipball/d4ef1a4440502c7036c5ccd91d986f165bc2a66d",
+                "reference": "d4ef1a4440502c7036c5ccd91d986f165bc2a66d",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3",
+                "silverstripe/admin": "^3",
+                "silverstripe/assets": "^3",
+                "silverstripe/cms": "^6",
+                "silverstripe/config": "^3",
+                "silverstripe/framework": "^6",
+                "silverstripe/versioned": "^3"
+            },
+            "require-dev": {
+                "phpstan/extension-installer": "^1.3",
+                "phpunit/phpunit": "^11.3",
+                "silverstripe/documentation-lint": "^2",
+                "silverstripe/standards": "^1",
+                "silverstripe/taxonomy": "^4",
+                "squizlabs/php_codesniffer": "^3.7",
+                "symbiote/silverstripe-queuedjobs": "^6"
+            },
+            "type": "silverstripe-vendormodule",
+            "extra": {
+                "expose": [
+                    "client/dist"
+                ]
+            },
+            "autoload": {
+                "psr-4": {
+                    "SilverStripe\\Reports\\": "code/",
+                    "SilverStripe\\Reports\\Tests\\": "tests/php/",
+                    "SilverStripe\\Reports\\Tests\\Behat\\Context\\": "tests/behat/src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "SilverStripe",
+                    "homepage": "http://silverstripe.com"
+                },
+                {
+                    "name": "The SilverStripe Community",
+                    "homepage": "http://silverstripe.org"
+                }
+            ],
+            "description": "Reports module for SilverStripe CMS",
+            "homepage": "http://silverstripe.org",
+            "keywords": [
+                "cms",
+                "reports",
+                "silverstripe"
+            ],
+            "support": {
+                "issues": "https://github.com/silverstripe/silverstripe-reports/issues",
+                "source": "https://github.com/silverstripe/silverstripe-reports/tree/6.3.1"
+            },
+            "time": "2026-11-06T01:07:35+00:00"
+        },
+        {
+            "name": "silverstripe/siteconfig",
+            "version": "6.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/silverstripe/silverstripe-siteconfig.git",
+                "reference": "8c027a8cb15c294034ecbce16f28075e8516035a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-siteconfig/zipball/8c027a8cb15c294034ecbce16f28075e8516035a",
+                "reference": "8c027a8cb15c294034ecbce16f28075e8516035a",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3",
+                "silverstripe/admin": "^3",
+                "silverstripe/framework": "^6.1"
+            },
+            "require-dev": {
+                "phpstan/extension-installer": "^1.3",
+                "phpunit/phpunit": "^11.3",
+                "silverstripe/standards": "^1",
+                "squizlabs/php_codesniffer": "^3.7"
+            },
+            "type": "silverstripe-vendormodule",
+            "autoload": {
+                "psr-4": {
+                    "SilverStripe\\SiteConfig\\": "code/",
+                    "SilverStripe\\SiteConfig\\Tests\\": "tests/php/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "Will Rossiter",
+                    "email": "will@fullscreen.io"
+                }
+            ],
+            "description": "Site wide settings administration.",
+            "keywords": [
+                "silverstripe",
+                "siteconfig"
+            ],
+            "support": {
+                "issues": "https://github.com/silverstripe/silverstripe-siteconfig/issues",
+                "source": "https://github.com/silverstripe/silverstripe-siteconfig/tree/6.3.0"
+            },
+            "time": "2026-03-25T23:50:23+00:00"
+        },
+        {
             "name": "silverstripe/supported-modules",
             "version": "2.1.1",
             "source": {
@@ -2754,6 +3018,131 @@
             "time": "2025-04-11T02:44:53+00:00"
         },
         {
+            "name": "silverstripe/versioned",
+            "version": "3.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/silverstripe/silverstripe-versioned.git",
+                "reference": "1fc3ee50ff3c15f55a2f7533797eff58ab37683a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-versioned/zipball/1fc3ee50ff3c15f55a2f7533797eff58ab37683a",
+                "reference": "1fc3ee50ff3c15f55a2f7533797eff58ab37683a",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3",
+                "silverstripe/framework": "^6.2",
+                "symfony/cache": "^7.0"
+            },
+            "require-dev": {
+                "phpstan/extension-installer": "^1.3",
+                "silverstripe/recipe-testing": "^4",
+                "silverstripe/standards": "^1",
+                "squizlabs/php_codesniffer": "^3.7"
+            },
+            "type": "silverstripe-vendormodule",
+            "autoload": {
+                "psr-4": {
+                    "SilverStripe\\Versioned\\": "src/",
+                    "SilverStripe\\Versioned\\Tests\\": "tests/php/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "SilverStripe",
+                    "homepage": "http://silverstripe.com"
+                },
+                {
+                    "name": "The SilverStripe Community",
+                    "homepage": "http://silverstripe.org"
+                }
+            ],
+            "description": "SilverStripe Versioned component",
+            "homepage": "http://silverstripe.org",
+            "keywords": [
+                "silverstripe",
+                "versioned"
+            ],
+            "support": {
+                "issues": "https://github.com/silverstripe/silverstripe-versioned/issues",
+                "source": "https://github.com/silverstripe/silverstripe-versioned/tree/3.3.0"
+            },
+            "time": "2026-10-27T15:31:47+00:00"
+        },
+        {
+            "name": "silverstripe/versioned-admin",
+            "version": "3.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/silverstripe/silverstripe-versioned-admin.git",
+                "reference": "1f80a16be9035108df19565a3d11a5587652ed6f"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/silverstripe/silverstripe-versioned-admin/zipball/1f80a16be9035108df19565a3d11a5587652ed6f",
+                "reference": "1f80a16be9035108df19565a3d11a5587652ed6f",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3",
+                "silverstripe/admin": "^3",
+                "silverstripe/framework": "^6.2",
+                "silverstripe/versioned": "^3.1"
+            },
+            "require-dev": {
+                "phpstan/extension-installer": "^1.3",
+                "phpunit/phpunit": "^11.3",
+                "silverstripe/cms": "^6",
+                "silverstripe/frameworktest": "^2",
+                "silverstripe/standards": "^1",
+                "squizlabs/php_codesniffer": "^3.7"
+            },
+            "type": "silverstripe-vendormodule",
+            "extra": {
+                "expose": [
+                    "client/dist"
+                ]
+            },
+            "autoload": {
+                "psr-4": {
+                    "SilverStripe\\VersionedAdmin\\": "src/",
+                    "SilverStripe\\VersionedAdmin\\Tests\\": "tests/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "SilverStripe",
+                    "homepage": "http://silverstripe.com"
+                },
+                {
+                    "name": "The SilverStripe Community",
+                    "homepage": "http://silverstripe.org"
+                }
+            ],
+            "description": "SilverStripe versioned admin interface",
+            "homepage": "http://silverstripe.org",
+            "keywords": [
+                "admin",
+                "silverstripe",
+                "versioned"
+            ],
+            "support": {
+                "issues": "https://github.com/silverstripe/silverstripe-versioned-admin/issues",
+                "source": "https://github.com/silverstripe/silverstripe-versioned-admin/tree/3.3.0"
+            },
+            "time": "2026-09-22T01:55:48+00:00"
+        },
+        {
             "name": "sminnee/callbacklist",
             "version": "0.1.1",
             "source": {
@@ -2803,24 +3192,28 @@
         },
         {
             "name": "sunnysideup/webpack_requirements_backend",
-            "version": "11.0.0",
+            "version": "dev-main",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sunnysideup/silverstripe-webpack_requirements_backend.git",
-                "reference": "b233971b8509fea77c5f45accd80d9a05266de37"
+                "reference": "19df931d3974e636ab6113c8893073805f704b15"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sunnysideup/silverstripe-webpack_requirements_backend/zipball/b233971b8509fea77c5f45accd80d9a05266de37",
-                "reference": "b233971b8509fea77c5f45accd80d9a05266de37",
+                "url": "https://api.github.com/repos/sunnysideup/silverstripe-webpack_requirements_backend/zipball/19df931d3974e636ab6113c8893073805f704b15",
+                "reference": "19df931d3974e636ab6113c8893073805f704b15",
                 "shasum": ""
             },
             "require": {
-                "silverstripe/framework": "^6.0"
+                "silverstripe/admin": "^3",
+                "silverstripe/assets": "^3",
+                "silverstripe/cms": "^6",
+                "silverstripe/framework": "^6.3.10"
             },
             "suggest": {
                 "sunnysideup/sswebpack_engine_only": "Add webpack itself"
             },
+            "default-branch": true,
             "type": "silverstripe-vendormodule",
             "extra": {
                 "installer-name": "webpack_requirements_backend"
@@ -2858,9 +3251,9 @@
             ],
             "support": {
                 "issues": "https://github.com/sunnysideup/silverstripe-webpack_requirements_backend/issues",
-                "source": "https://github.com/sunnysideup/silverstripe-webpack_requirements_backend/tree/11.0.0"
+                "source": "https://github.com/sunnysideup/silverstripe-webpack_requirements_backend/tree/main"
             },
-            "time": "2026-04-28T06:07:04+00:00"
+            "time": "2026-12-05T00:19:43+00:00"
         },
         {
             "name": "symfony/cache",
@@ -5309,65 +5702,11 @@
             "time": "2026-11-27T13:07:44+00:00"
         }
     ],
-    "packages-dev": [
-        {
-            "name": "sunnysideup/sswebpack_engine_only",
-            "version": "6.x-dev",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/sunnysideup/silverstripe-sswebpack_engine_only.git",
-                "reference": "ca4c300e5351bdec91941018ec7595518daa63f5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/sunnysideup/silverstripe-sswebpack_engine_only/zipball/ca4c300e5351bdec91941018ec7595518daa63f5",
-                "reference": "ca4c300e5351bdec91941018ec7595518daa63f5",
-                "shasum": ""
-            },
-            "suggest": {
-                "silverstripe/framework": "Use with ^4.0 || ^5.0 || ^6.0",
-                "sunnysideup/webpack_requirements_backend": "Use with dev-master (or any version) To make it work with Silvertripe"
-            },
-            "bin": [
-                "bin/webpack-install",
-                "bin/webpack-dev",
-                "bin/webpack-watch",
-                "bin/webpack-build"
-            ],
-            "type": "silverstripe-theme",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "BSD-3-Clause"
-            ],
-            "authors": [
-                {
-                    "name": "Nicolaas Francken",
-                    "email": "modules@sunnysideup.co.nz",
-                    "role": "lead developer"
-                }
-            ],
-            "description": "Webpack engine for Silverstripe without any theme at all. Use this with any theme / module you are building. You can also use it without SilverStripe at all. ",
-            "keywords": [
-                "Silverstripe-CMS",
-                "blank theme",
-                "cms",
-                "front-end framework",
-                "silverstripe",
-                "silverstripe webpack",
-                "webpack",
-                "webpack theme"
-            ],
-            "support": {
-                "issues": "https://github.com/sunnysideup/silverstripe-sswebpack_engine_only/issues",
-                "source": "https://github.com/sunnysideup/silverstripe-sswebpack_engine_only/tree/6"
-            },
-            "time": "2026-04-15T10:33:33+00:00"
-        }
-    ],
+    "packages-dev": [],
     "aliases": [],
     "minimum-stability": "dev",
     "stability-flags": {
-        "sunnysideup/sswebpack_engine_only": 20
+        "sunnysideup/webpack_requirements_backend": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
