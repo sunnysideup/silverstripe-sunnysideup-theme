@@ -88,12 +88,7 @@ footer#footer {
             border: 2px solid #fff;
             box-sizing: border-box;
             // small flag under the partner logos (a real <img>, see Footer.ss)
-            &.pride-flag {
-                border-radius: 50%;
-            }
-            &.ellis-park {
-                border-radius: 5px;
-            }
+            border-radius: 5px;
         }
     }
     .image-holder {
